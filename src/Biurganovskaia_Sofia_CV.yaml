@@ -44,15 +44,6 @@ cv:
     awards and scholarships:
       - JetBrains Scholarship in Neapolis University Paphos
     work experience:
-      - company: Hyperskill
-        position: Educational content creator
-        location: Paphos, Cyprus
-        start_date: 2023-02
-        end_date: 2024-02
-        highlights:
-          - Created educational content for the Hyperskill platform
-          - Tested other authors' content
-          - Fixed bugs, errors, and typos according to user feedback
       - company: JetBrains
         position: Software Developer at JetBrains Academy
         location: Berlin, Germany
@@ -71,6 +62,15 @@ cv:
           - 'Developed and maintained features of the JetBrains Academy IntelliJ plugin.'
           - 'Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).'
           - 'Started contributing to the design and development of Spring-based backend services.'
+      - company: Hyperskill
+        position: Educational content creator
+        location: Paphos, Cyprus
+        start_date: 2023-02
+        end_date: 2024-02
+        highlights:
+          - Created educational content for the Hyperskill platform
+          - Tested other authors' content
+          - Fixed bugs, errors, and typos according to user feedback
 
     technologies:
       - label: Languages
