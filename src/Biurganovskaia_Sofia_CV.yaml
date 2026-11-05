@@ -1,8 +1,8 @@
 cv:
   name: Sofia Biurganovskaia
-  location: Paphos, Cyprus
+  location: Berlin, Germany
   email: biurganovskaia@gmail.com
-  phone: tel:+357 9445 2184
+  phone: tel:+4915259003023
   social_networks:
     - network: GitHub
       username: SonyaBurg
@@ -54,19 +54,29 @@ cv:
           - Tested other authors' content
           - Fixed bugs, errors, and typos according to user feedback
       - company: JetBrains
+        position: Software Developer at JetBrains Academy
+        location: Berlin, Germany
+        start_date: 2026-01
+        highlights:
+          - 'Primary engineer responsible for maintaining and operating JetBrains Academy backend services.'
+          - 'Design, develop, and maintain Spring-based services running on Kubernetes in GCP and AWS.'
+          - 'Own service reliability: monitoring and alerting with Prometheus and Grafana, incident investigation, and database maintenance.'
+          - 'Build and support event-driven integrations using Kafka.'
+      - company: JetBrains
         position: Junior Developer at JetBrains Academy
         location: Paphos, Cyprus
         start_date: 2024-03
+        end_date: 2025-12
         highlights:
-          - 'I am developing and maintaining JetBrains IntelliJ plugin features.'
+          - 'Developed and maintained features of the JetBrains Academy IntelliJ plugin.'
           - 'Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).'
-          - 'My current responsibilities include designing, developing, and maintaining Spring-based services.'
+          - 'Started contributing to the design and development of Spring-based backend services.'
 
     technologies:
       - label: Languages
         details: Kotlin, C/C++, Java, Python
       - label: Technologies
-        details: Spring, Git, Docker, Kubernetes, Gradle, AWS, PostgreSQL
+        details: Spring, Kafka, PostgreSQL, Docker, Kubernetes, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
     projects:
       - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
         date: 2024-09
