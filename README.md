@@ -52,14 +52,6 @@ JetBrains Scholarship in Neapolis University Paphos
 
 # Work Experience
 
-## Hyperskill, Educational content creator
-
-- Feb 2023 – Feb 2024
-- Paphos, Cyprus
-- Created educational content for the Hyperskill platform
-- Tested other authors' content
-- Fixed bugs, errors, and typos according to user feedback
-
 ## JetBrains, Software Developer at JetBrains Academy
 
 - Jan 2026 – present
@@ -76,6 +68,14 @@ JetBrains Scholarship in Neapolis University Paphos
 - Developed and maintained features of the JetBrains Academy IntelliJ plugin.
 - Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).
 - Started contributing to the design and development of Spring-based backend services.
+
+## Hyperskill, Educational content creator
+
+- Feb 2023 – Feb 2024
+- Paphos, Cyprus
+- Created educational content for the Hyperskill platform
+- Tested other authors' content
+- Fixed bugs, errors, and typos according to user feedback
 
 # Technologies
 
