@@ -28,9 +28,9 @@ Picture this:
 <!-- Remove above in src/markdown/Header.j2.md not in README.md -->
 # Sofia Biurganovskaia's CV
 
-- Phone: +357 94 452184
+- Phone: +49 1525 9003023
 - Email: [biurganovskaia@gmail.com](mailto:biurganovskaia@gmail.com)
-- Location: Paphos, Cyprus
+- Location: Berlin, Germany
 - GitHub: [SonyaBurg](https://github.com/SonyaBurg)
 - LinkedIn: [sofia-biurganovskaia](https://linkedin.com/in/sofia-biurganovskaia)
 - Telegram: [re_discoo](https://t.me/re_discoo)
@@ -60,18 +60,27 @@ JetBrains Scholarship in Neapolis University Paphos
 - Tested other authors' content
 - Fixed bugs, errors, and typos according to user feedback
 
+## JetBrains, Software Developer at JetBrains Academy
+
+- Jan 2026 – present
+- Berlin, Germany
+- Primary engineer responsible for maintaining and operating JetBrains Academy backend services.
+- Design, develop, and maintain Spring-based services running on Kubernetes in GCP and AWS.
+- Own service reliability: monitoring and alerting with Prometheus and Grafana, incident investigation, and database maintenance.
+- Build and support event-driven integrations using Kafka.
+
 ## JetBrains, Junior Developer at JetBrains Academy
 
-- Mar 2024 – present
+- Mar 2024 – Dec 2025
 - Paphos, Cyprus
-- I am developing and maintaining JetBrains IntelliJ plugin features.
+- Developed and maintained features of the JetBrains Academy IntelliJ plugin.
 - Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).
-- My current responsibilities include designing, developing, and maintaining Spring-based services.
+- Started contributing to the design and development of Spring-based backend services.
 
 # Technologies
 
 - Languages: Kotlin, C/C++, Java, Python
-- Technologies: Spring, Git, Docker, Kubernetes, Gradle, AWS, PostgreSQL
+- Technologies: Spring, Kafka, PostgreSQL, Docker, Kubernetes, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
 # Projects
 
 ## [Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)
