@@ -96,8 +96,8 @@ cv:
           - Developed a custom bootloader and a custom kernel from scratch for the operating systems course.
           - 'Tools Used: C, Assembly, QEMU'
 
-      - name: '[ISP](https://github.com/asahium/isp)'
-        date: 2024-05
+      - name: '[ISP](https://github.com/SonyaBurg/isp)'
+        date: 2024-01
         highlights:
           - 'Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.'
 
