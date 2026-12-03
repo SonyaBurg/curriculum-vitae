@@ -80,11 +80,6 @@ cv:
         highlights:
           - Created and reviewed programming courses for the Hyperskill platform.
 
-    technologies:
-      - label: Languages
-        details: Kotlin, C/C++, Java, Python
-      - label: Technologies
-        details: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
     projects:
       - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
         date: 2024-09
@@ -102,13 +97,25 @@ cv:
         highlights:
           - 'Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.'
 
+    technologies:
+      - label: Languages
+        details: Kotlin, C/C++, Java, Python
+      - label: Technologies
+        details: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
+
     selected schools and workshops:
       - company: 'JetBrains'
         position: 'AI Hackathon'
-        start_date: 2025-02-02
-        end_date: 2025-02-08
+        date: 2025-09
+        highlights:
+          - "Built a voice-controlled AI assistant for IntelliJ-based IDEs: users talk to an agent that performs IDE actions, edits code, and runs Git operations on their behalf."
+
+      - company: 'JetBrains'
+        position: 'AI Hackathon'
+        date: 2025-02
         highlights:
           - "Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution."
+
       - company: 'JetBrains'
         position: 'Concurrent programming intensive course'
         location: ''
