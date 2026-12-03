@@ -36,13 +36,17 @@ Picture this:
 - Telegram: [re_discoo](https://t.me/re_discoo)
 
 
+# Summary
+
+Backend engineer at JetBrains working on JVM services; background in compilers and OS internals.
+
 # Education
 
 ## ITMO University, BS in Computer Science
 
 - 2021 – 2023
 
-## Neapolis University Pafos, BS in Applied Computer Science JetBrains Program
+## Neapolis University Paphos, BS in Applied Computer Science JetBrains Program
 
 - 2023 – 2025
 
@@ -73,9 +77,7 @@ JetBrains Scholarship in Neapolis University Paphos
 
 - Feb 2023 – Feb 2024
 - Paphos, Cyprus
-- Created educational content for the Hyperskill platform
-- Tested other authors' content
-- Fixed bugs, errors, and typos according to user feedback
+- Created and reviewed programming courses for the Hyperskill platform.
 
 # Technologies
 
@@ -88,34 +90,28 @@ JetBrains Scholarship in Neapolis University Paphos
 - Sept 2024
 - Developed a [plugin](https://github.com/SonyaBurg/kotlin-constexpr-support) for the backend of Kotlin Compiler that allows evaluation of constant expressions at compile-time.
 
-## [ISP](https://github.com/asahium/isp)
-
-- May 2024
-- Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.
-
-## Custom bootloader
+## Custom bootloader and kernel
 
 - May 2024
 - Developed a custom bootloader and a custom kernel from scratch for the operating systems course.
 - Tools Used: C, Assembly, QEMU
 
-## Plugin for Minecraft
+## [ISP](https://github.com/asahium/isp)
 
-- Aug 2021
-- Developed a plugin for Minecraft that turns built-in peaceful mobs into hostile ones and adds the possibility to launch a tornado.
-- Tools Used: Java, Spigot API
+- May 2024
+- Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.
 
 # Selected Schools and Workshops
-
-## JetBrains, AI Hackathon
-
-- Feb 2025 – Feb 2025
-- Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution.
 
 ## Wargaming, Forge, Maintenance course
 
 - Mar 2024 – June 2024
 - Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)
+
+## JetBrains, AI Hackathon
+
+- Feb 2025 – Feb 2025
+- Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution.
 
 ## JetBrains, Concurrent programming intensive course
 
