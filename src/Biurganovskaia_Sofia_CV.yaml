@@ -28,6 +28,8 @@ cv:
     #       start writing your section!
     #   - bullet: '[Here](https://docs.rendercv.com/user_guide/),
     #       you can find a comprehensive user guide for RenderCV.'
+    summary:
+      - 'Backend engineer at JetBrains working on JVM services; background in compilers and OS internals.'
     education:
       - institution: ITMO University
         area: Computer Science
@@ -35,7 +37,7 @@ cv:
         start_date: 2021
         end_date: 2023
 
-      - institution: Neapolis University Pafos
+      - institution: Neapolis University Paphos
         area: Applied Computer Science JetBrains Program
         degree: BS
         start_date: 2023
@@ -68,9 +70,7 @@ cv:
         start_date: 2023-02
         end_date: 2024-02
         highlights:
-          - Created educational content for the Hyperskill platform
-          - Tested other authors' content
-          - Fixed bugs, errors, and typos according to user feedback
+          - Created and reviewed programming courses for the Hyperskill platform.
 
     technologies:
       - label: Languages
@@ -78,27 +78,21 @@ cv:
       - label: Technologies
         details: Spring, Kafka, PostgreSQL, Docker, Kubernetes, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
     projects:
-      - name: '[ISP](https://github.com/asahium/isp)'
-        date: 2024-05
-        highlights:
-          - 'Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.'
-
       - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
         date: 2024-09
         highlights:
           - 'Developed a [plugin](https://github.com/SonyaBurg/kotlin-constexpr-support) for the backend of Kotlin Compiler that allows evaluation of constant expressions at compile-time.'
 
-      - name: Custom bootloader
+      - name: Custom bootloader and kernel
         date: 2024-05
         highlights:
           - Developed a custom bootloader and a custom kernel from scratch for the operating systems course.
           - 'Tools Used: C, Assembly, QEMU'
 
-      - name: Plugin for Minecraft
-        date: 2021-08
+      - name: '[ISP](https://github.com/asahium/isp)'
+        date: 2024-05
         highlights:
-          - Developed a plugin for Minecraft that turns built-in peaceful mobs into hostile ones and adds the possibility to launch a tornado.
-          - 'Tools Used: Java, Spigot API'
+          - 'Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.'
 
     selected schools and workshops:
       - company: 'Wargaming, Forge'
