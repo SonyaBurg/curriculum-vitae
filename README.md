@@ -103,9 +103,9 @@ JetBrains Scholarship in Neapolis University Paphos
 - Developed a custom bootloader and a custom kernel from scratch for the operating systems course.
 - Tools Used: C, Assembly, QEMU
 
-## [ISP](https://github.com/asahium/isp)
+## [ISP](https://github.com/SonyaBurg/isp)
 
-- May 2024
+- Jan 2024
 - Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.
 
 # Selected Schools and Workshops
