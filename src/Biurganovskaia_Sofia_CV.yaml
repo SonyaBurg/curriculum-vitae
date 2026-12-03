@@ -35,7 +35,7 @@ cv:
         area: Computer Science
         degree: BS
         start_date: 2021
-        end_date: 2023
+        end_date: 2023, transferred
 
       - institution: Neapolis University Paphos
         area: Applied Computer Science JetBrains Program
@@ -136,6 +136,7 @@ cv:
     miscellaneous:
       - bullet: 'English level C1 ([IELTS 8.0](https://drive.google.com/file/d/1d7x1HtVZTvp45cFnm_21eMtTf5pq8atW/view?usp=sharing), taken in Feb 2025)'
       - bullet: 'French level B2'
+      - bullet: 'German level B1 in progress'
 
 design:
   theme: classic
