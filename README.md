@@ -40,21 +40,6 @@ Picture this:
 
 Backend engineer at JetBrains building and operating JVM services (Java 21, Spring, Kafka) on Kubernetes; background in compilers (Kotlin compiler plugin) and OS internals.
 
-# Education
-
-## ITMO University, BS in Computer Science
-
-- 2021 – 2023
-- Transferred to Neapolis University Paphos (JetBrains program).
-
-## Neapolis University Paphos, BS in Applied Computer Science JetBrains Program
-
-- 2023 – 2025
-
-# Awards and Scholarships
-
-JetBrains Scholarship in Neapolis University Paphos
-
 # Work Experience
 
 ## JetBrains, Site Reliability Engineer (20%, in parallel with main role)
@@ -71,7 +56,7 @@ JetBrains Scholarship in Neapolis University Paphos
 - Primary engineer responsible for maintaining and operating JetBrains Academy backend services.
 - Design, develop, and maintain Spring-based services running on Kubernetes in GCP and AWS.
 - Own service reliability: monitoring and alerting with Prometheus and Grafana, incident investigation, and database maintenance.
-- Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave was then resolved by simply rebuilding the base image and services.
+- Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave required only a rebuild instead of per-service patching.
 - Build and support event-driven integrations using Kafka.
 
 ## JetBrains, Intern, then Junior Developer at JetBrains Academy
@@ -87,6 +72,21 @@ JetBrains Scholarship in Neapolis University Paphos
 - Feb 2023 – Feb 2024
 - Paphos, Cyprus
 - Created and reviewed programming courses for the Hyperskill platform.
+
+# Education
+
+## ITMO University, BS in Computer Science
+
+- 2021 – 2023
+- Transferred to Neapolis University Paphos (JetBrains program).
+
+## Neapolis University Paphos, BS in Applied Computer Science JetBrains Program
+
+- 2023 – 2025
+
+# Awards and Scholarships
+
+JetBrains Scholarship in Neapolis University Paphos
 
 # Projects
 
@@ -112,15 +112,11 @@ JetBrains Scholarship in Neapolis University Paphos
 - Technologies: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
 # Selected Schools and Workshops
 
-## JetBrains, AI Hackathon
+## JetBrains, AI Hackathons
 
-- Sept 2025
-- Built a voice-controlled AI assistant for IntelliJ-based IDEs: users talk to an agent that performs IDE actions, edits code, and runs Git operations on their behalf.
-
-## JetBrains, AI Hackathon
-
-- Feb 2025
-- Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution.
+- 2025-09 and 2025-02
+- AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations
+- LLM-based stack trace explanation and refactoring of learner solutions.
 
 ## JetBrains, Concurrent programming intensive course
 
