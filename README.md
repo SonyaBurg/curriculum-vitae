@@ -38,13 +38,14 @@ Picture this:
 
 # Summary
 
-Backend engineer at JetBrains working on JVM services; background in compilers and OS internals.
+Backend engineer at JetBrains building and operating JVM services (Java 21, Spring, Kafka) on Kubernetes; background in compilers (Kotlin compiler plugin) and OS internals.
 
 # Education
 
 ## ITMO University, BS in Computer Science
 
 - 2021 – 2023
+- Transferred to Neapolis University Paphos (JetBrains program).
 
 ## Neapolis University Paphos, BS in Applied Computer Science JetBrains Program
 
@@ -63,7 +64,7 @@ JetBrains Scholarship in Neapolis University Paphos
 - Contribute to the SRE team: Kubernetes infrastructure managed with Terraform and Helm.
 - Work with Kyverno policies for Kubernetes clusters.
 
-## JetBrains, Software Developer at JetBrains Academy
+## JetBrains, Software Engineer (Backend) at JetBrains Academy
 
 - Jan 2026 – present
 - Berlin, Germany
@@ -73,13 +74,13 @@ JetBrains Scholarship in Neapolis University Paphos
 - Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave was then resolved by simply rebuilding the base image and services.
 - Build and support event-driven integrations using Kafka.
 
-## JetBrains, Junior Developer at JetBrains Academy
+## JetBrains, Intern, then Junior Developer at JetBrains Academy
 
 - Mar 2024 – Dec 2025
 - Paphos, Cyprus
 - Developed and maintained features of the JetBrains Academy IntelliJ plugin.
 - Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).
-- Started contributing to the design and development of Spring-based backend services.
+- As a junior, started contributing to the design and development of Spring-based backend services.
 
 ## Hyperskill, Educational content creator
 
@@ -87,10 +88,6 @@ JetBrains Scholarship in Neapolis University Paphos
 - Paphos, Cyprus
 - Created and reviewed programming courses for the Hyperskill platform.
 
-# Technologies
-
-- Languages: Kotlin, C/C++, Java, Python
-- Technologies: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
 # Projects
 
 ## [Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)
@@ -109,33 +106,34 @@ JetBrains Scholarship in Neapolis University Paphos
 - Jan 2024
 - Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.
 
+# Technologies
+
+- Languages: Kotlin, C/C++, Java, Python
+- Technologies: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
 # Selected Schools and Workshops
-
-## Wargaming, Forge, Maintenance course
-
-- Mar 2024 – June 2024
-- Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)
 
 ## JetBrains, AI Hackathon
 
-- Feb 2025 – Feb 2025
+- Sept 2025
+- Built a voice-controlled AI assistant for IntelliJ-based IDEs: users talk to an agent that performs IDE actions, edits code, and runs Git operations on their behalf.
+
+## JetBrains, AI Hackathon
+
+- Feb 2025
 - Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution.
 
 ## JetBrains, Concurrent programming intensive course
 
 - May 2023 – June 2023
 
-## Yandex, Mobile development summer school
+## Wargaming, Forge, Maintenance course
 
-- June 2022 – Aug 2022
-
-## JetBrains, Machine learning summer school
-
-- Aug 2021
-- Passed with a certificate of successful completion
+- Mar 2024 – June 2024
+- Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)
 
 # Miscellaneous
 
+- Work authorization: EU Blue Card holder (Germany), no visa sponsorship required
 - English level C1 ([IELTS 8.0](https://drive.google.com/file/d/1d7x1HtVZTvp45cFnm_21eMtTf5pq8atW/view?usp=sharing), taken in Feb 2025)
 - French level B2
-- Diploma of 2nd degree in the All-Russian Olympiad in Linguistics (2018)
+- German level B1 in progress
