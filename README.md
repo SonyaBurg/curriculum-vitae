@@ -114,9 +114,9 @@ JetBrains Scholarship in Neapolis University Paphos
 
 ## JetBrains, AI Hackathons
 
-- 2025-09 and 2025-02
-- AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations
-- LLM-based stack trace explanation and refactoring of learner solutions.
+- 2025
+- AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations (Sept 2025).
+- LLM-based stack trace explanation and refactoring of learner solutions (Feb 2025).
 
 ## JetBrains, Concurrent programming intensive course
 
