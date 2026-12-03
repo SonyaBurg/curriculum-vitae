@@ -122,6 +122,13 @@ cv:
         start_date: 2023-05
         end_date: 2023-06
 
+      - company: 'Wargaming, Forge'
+        position: 'Maintenance course'
+        start_date: 2024-03
+        end_date: 2024-06
+        highlights:
+          - 'Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)'
+
     miscellaneous:
       - bullet: 'English level C1 ([IELTS 8.0](https://drive.google.com/file/d/1d7x1HtVZTvp45cFnm_21eMtTf5pq8atW/view?usp=sharing), taken in Feb 2025)'
       - bullet: 'French level B2'
