@@ -56,6 +56,13 @@ JetBrains Scholarship in Neapolis University Paphos
 
 # Work Experience
 
+## JetBrains, Site Reliability Engineer (20%, in parallel with main role)
+
+- Nov 2026 – present
+- Berlin, Germany
+- Contribute to the SRE team: Kubernetes infrastructure managed with Terraform and Helm.
+- Work with Kyverno policies for Kubernetes clusters.
+
 ## JetBrains, Software Developer at JetBrains Academy
 
 - Jan 2026 – present
@@ -82,7 +89,7 @@ JetBrains Scholarship in Neapolis University Paphos
 # Technologies
 
 - Languages: Kotlin, C/C++, Java, Python
-- Technologies: Spring, Kafka, PostgreSQL, Docker, Kubernetes, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
+- Technologies: Spring, Kafka, PostgreSQL, Docker, Kubernetes, Helm, Terraform, Kyverno, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
 # Projects
 
 ## [Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)
