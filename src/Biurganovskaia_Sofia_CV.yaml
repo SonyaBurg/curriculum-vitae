@@ -78,15 +78,15 @@ cv:
       - label: Technologies
         details: Spring, Kafka, PostgreSQL, Docker, Kubernetes, GCP, AWS, Prometheus, Grafana, Git, Gradle, CI/CD
     projects:
-      - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
-        date: 2024-09
-        highlights:
-          - 'Developed a [plugin](https://github.com/SonyaBurg/kotlin-constexpr-support) for the backend of Kotlin Compiler that allows evaluation of constant expressions at compile-time.'
-
       - name: '[ISP](https://github.com/asahium/isp)'
         date: 2024-05
         highlights:
           - 'Developed an internet provider from scratch with BGP, NAT, DHCP, DNS using BIRD, FRRouting, iptables, and dnsmasq. Supports IPv4 and IPv6.'
+
+      - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
+        date: 2024-09
+        highlights:
+          - 'Developed a [plugin](https://github.com/SonyaBurg/kotlin-constexpr-support) for the backend of Kotlin Compiler that allows evaluation of constant expressions at compile-time.'
 
       - name: Custom bootloader
         date: 2024-05
@@ -101,12 +101,6 @@ cv:
           - 'Tools Used: Java, Spigot API'
 
     selected schools and workshops:
-      - company: 'JetBrains'
-        position: 'AI Hackathon'
-        start_date: 2025-02-02
-        end_date: 2025-02-08
-        highlights:
-          - "Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution."
       - company: 'Wargaming, Forge'
         position: 'Maintenance course'
         start_date: 2024-03
@@ -114,6 +108,12 @@ cv:
         highlights:
           - 'Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)'
 
+      - company: 'JetBrains'
+        position: 'AI Hackathon'
+        start_date: 2025-02-02
+        end_date: 2025-02-08
+        highlights:
+          - "Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution."
       - company: 'JetBrains'
         position: 'Concurrent programming intensive course'
         location: ''
