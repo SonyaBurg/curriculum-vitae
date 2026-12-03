@@ -109,10 +109,10 @@ cv:
     selected schools and workshops:
       - company: 'JetBrains'
         position: 'AI Hackathons'
-        date: 2025-09 and 2025-02
+        date: 2025
         highlights:
-          - "AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations"
-          - "LLM-based stack trace explanation and refactoring of learner solutions."
+          - "AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations (Sept 2025)."
+          - "LLM-based stack trace explanation and refactoring of learner solutions (Feb 2025)."
 
       - company: 'JetBrains'
         position: 'Concurrent programming intensive course'
