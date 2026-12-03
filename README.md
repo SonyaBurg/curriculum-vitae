@@ -70,6 +70,7 @@ JetBrains Scholarship in Neapolis University Paphos
 - Primary engineer responsible for maintaining and operating JetBrains Academy backend services.
 - Design, develop, and maintain Spring-based services running on Kubernetes in GCP and AWS.
 - Own service reliability: monitoring and alerting with Prometheus and Grafana, incident investigation, and database maintenance.
+- Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave was then resolved by simply rebuilding the base image and services.
 - Build and support event-driven integrations using Kafka.
 
 ## JetBrains, Junior Developer at JetBrains Academy
