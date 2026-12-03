@@ -29,7 +29,7 @@ cv:
     #   - bullet: '[Here](https://docs.rendercv.com/user_guide/),
     #       you can find a comprehensive user guide for RenderCV.'
     summary:
-      - 'Backend engineer at JetBrains working on JVM services; background in compilers and OS internals.'
+      - 'Backend engineer at JetBrains building and operating JVM services (Java 21, Spring, Kafka) on Kubernetes; background in compilers (Kotlin compiler plugin) and OS internals.'
     education:
       - institution: ITMO University
         area: Computer Science
