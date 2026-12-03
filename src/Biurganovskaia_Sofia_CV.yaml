@@ -30,23 +30,6 @@ cv:
     #       you can find a comprehensive user guide for RenderCV.'
     summary:
       - 'Backend engineer at JetBrains building and operating JVM services (Java 21, Spring, Kafka) on Kubernetes; background in compilers (Kotlin compiler plugin) and OS internals.'
-    education:
-      - institution: ITMO University
-        area: Computer Science
-        degree: BS
-        start_date: 2021
-        end_date: 2023
-        highlights:
-          - 'Transferred to Neapolis University Paphos (JetBrains program).'
-
-      - institution: Neapolis University Paphos
-        area: Applied Computer Science JetBrains Program
-        degree: BS
-        start_date: 2023
-        end_date: 2025
-
-    awards and scholarships:
-      - JetBrains Scholarship in Neapolis University Paphos
     work experience:
       - company: JetBrains
         position: Site Reliability Engineer (20%, in parallel with main role)
@@ -63,7 +46,7 @@ cv:
           - 'Primary engineer responsible for maintaining and operating JetBrains Academy backend services.'
           - 'Design, develop, and maintain Spring-based services running on Kubernetes in GCP and AWS.'
           - 'Own service reliability: monitoring and alerting with Prometheus and Grafana, incident investigation, and database maintenance.'
-          - 'Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave was then resolved by simply rebuilding the base image and services.'
+          - 'Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave required only a rebuild instead of per-service patching.'
           - 'Build and support event-driven integrations using Kafka.'
       - company: JetBrains
         position: Intern, then Junior Developer at JetBrains Academy
@@ -81,6 +64,24 @@ cv:
         end_date: 2024-02
         highlights:
           - Created and reviewed programming courses for the Hyperskill platform.
+
+    education:
+      - institution: ITMO University
+        area: Computer Science
+        degree: BS
+        start_date: 2021
+        end_date: 2023
+        highlights:
+          - 'Transferred to Neapolis University Paphos (JetBrains program).'
+
+      - institution: Neapolis University Paphos
+        area: Applied Computer Science JetBrains Program
+        degree: BS
+        start_date: 2023
+        end_date: 2025
+
+    awards and scholarships:
+      - JetBrains Scholarship in Neapolis University Paphos
 
     projects:
       - name: '[Constant evaluation in Kotlin](https://drive.google.com/file/d/1AD9tS-M0FZX2eGw5dcnHjX_YyEh3BLGl/view?usp=sharing)'
@@ -107,16 +108,11 @@ cv:
 
     selected schools and workshops:
       - company: 'JetBrains'
-        position: 'AI Hackathon'
-        date: 2025-09
+        position: 'AI Hackathons'
+        date: 2025-09 and 2025-02
         highlights:
-          - "Built a voice-controlled AI assistant for IntelliJ-based IDEs: users talk to an agent that performs IDE actions, edits code, and runs Git operations on their behalf."
-
-      - company: 'JetBrains'
-        position: 'AI Hackathon'
-        date: 2025-02
-        highlights:
-          - "Over the course of the hackathon we developed multiple [AI-driven features](https://github.com/JetBrains/educational-plugin/tree/ai-hackathon-features) integrated into IDE environment, allowing stacktrace explanation in a human-readable language and code refactoring of a learner's solution."
+          - "AI features for IntelliJ-based IDEs: a voice-controlled agent that performs IDE actions, edits code and runs Git operations"
+          - "LLM-based stack trace explanation and refactoring of learner solutions."
 
       - company: 'JetBrains'
         position: 'Concurrent programming intensive course'
