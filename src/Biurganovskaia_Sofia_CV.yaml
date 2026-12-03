@@ -35,7 +35,9 @@ cv:
         area: Computer Science
         degree: BS
         start_date: 2021
-        end_date: 2023, transferred
+        end_date: 2023
+        highlights:
+          - 'Transferred to Neapolis University Paphos (JetBrains program).'
 
       - institution: Neapolis University Paphos
         area: Applied Computer Science JetBrains Program
@@ -54,7 +56,7 @@ cv:
           - 'Contribute to the SRE team: Kubernetes infrastructure managed with Terraform and Helm.'
           - 'Work with Kyverno policies for Kubernetes clusters.'
       - company: JetBrains
-        position: Software Developer at JetBrains Academy
+        position: Software Engineer (Backend) at JetBrains Academy
         location: Berlin, Germany
         start_date: 2026-01
         highlights:
@@ -64,14 +66,14 @@ cv:
           - 'Remediated JDK trust-store vulnerabilities (compromised CA chains enabling TLS MITM) across 7 services by introducing a shared Java 21 base image on a patched Amazon Corretto release, built in CI and published to a private registry for Jib-based deployments. A follow-up vulnerability wave was then resolved by simply rebuilding the base image and services.'
           - 'Build and support event-driven integrations using Kafka.'
       - company: JetBrains
-        position: Junior Developer at JetBrains Academy
+        position: Intern, then Junior Developer at JetBrains Academy
         location: Paphos, Cyprus
         start_date: 2024-03
         end_date: 2025-12
         highlights:
           - 'Developed and maintained features of the JetBrains Academy IntelliJ plugin.'
           - 'Added [integration of JetBrains Academy plugin with Rider IDE and Unity Editor](https://drive.google.com/file/d/1WoW1RgmzC_QNE1PJSZ3Bqexz9DNVAvin/view?usp=sharing).'
-          - 'Started contributing to the design and development of Spring-based backend services.'
+          - 'As a junior, started contributing to the design and development of Spring-based backend services.'
       - company: Hyperskill
         position: Educational content creator
         location: Paphos, Cyprus
@@ -130,6 +132,7 @@ cv:
           - 'Passed with a [certificate of successful completion](https://drive.google.com/file/d/1p-x37Ugsu4JONwdZj5UdreDqEqGhXrW3/view?usp=sharing)'
 
     miscellaneous:
+      - bullet: 'Work authorization: EU Blue Card holder (Germany), no visa sponsorship required'
       - bullet: 'English level C1 ([IELTS 8.0](https://drive.google.com/file/d/1d7x1HtVZTvp45cFnm_21eMtTf5pq8atW/view?usp=sharing), taken in Feb 2025)'
       - bullet: 'French level B2'
       - bullet: 'German level B1 in progress'
